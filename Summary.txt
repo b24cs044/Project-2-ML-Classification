@@ -1,0 +1,11 @@
+2. Written Report (250–350 Words): Explain What Overfitting Is and How Random Forest Solves It
+
+Overfitting is a common problem in machine learning that occurs when a model learns the training data too closely instead of identifying the underlying patterns. Rather than understanding general relationships, the model memorizes specific examples, random variations, and noise present in the training dataset. As a result, the model performs extremely well on training data but produces poor results when tested on new, unseen data.
+
+A simple way to understand overfitting is to compare it to a student who memorizes answers from practice questions without actually learning the concepts. That student may achieve excellent marks on familiar questions but struggle when presented with different questions in an examination. Similarly, an overfitted machine learning model loses its ability to generalize.
+
+Decision Trees are particularly vulnerable to overfitting because they can continue splitting until they create highly specific decision rules for every training sample. Although this may increase training accuracy, it often reduces prediction accuracy on real-world data.
+
+Random Forest addresses this issue using an ensemble learning approach. Instead of relying on a single decision tree, Random Forest creates multiple decision trees and combines their predictions. Each tree is trained using a random subset of the training data and a random subset of input features. Because every tree sees slightly different information, they produce different prediction patterns.
+
+When making the final prediction, Random Forest aggregates the outputs of all trees through majority voting for classification tasks. This averaging process reduces the influence of individual errors and prevents memorization of noise. As a result, Random Forest produces a more stable, accurate, and reliable model that generalizes better to unseen data.
